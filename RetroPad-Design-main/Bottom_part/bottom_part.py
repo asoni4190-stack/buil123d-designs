@@ -82,4 +82,4 @@ with BuildPart() as base_body:
 result_part = base_body.part
 show(result_part)
 
-export_stl(result_part, "/Users/softage/RetroPad-Design/Bottom_part/bottom_part_generated.stl")
+export_stl(result_part, "/Users/RetroPad-Design/Bottom_part/bottom_part_generated.stl")
