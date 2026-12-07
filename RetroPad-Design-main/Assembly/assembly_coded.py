@@ -2,10 +2,10 @@ from build123d import *
 from ocp_vscode import show
 
 import sys
-sys.path.append("/Users/softage/RetroPad-Design/Top_shell")
-sys.path.append("/Users/softage/RetroPad-Design/Button")
-sys.path.append("/Users/softage/RetroPad-Design/Dpad")
-sys.path.append("/Users/softage/RetroPad-Design/Bottom_part")
+sys.path.append("/Users/RetroPad-Design/Top_shell")
+sys.path.append("/Users/RetroPad-Design/Button")
+sys.path.append("/Users/RetroPad-Design/Dpad")
+sys.path.append("/Users/RetroPad-Design/Bottom_part")
 
 from Top_Shell_Completed import result_part as ts
 from Button import result_part as btn
@@ -59,4 +59,4 @@ btm1 = btm1.moved(Location((0, 0, btm_height)))        # place below TS
 show(ts, btn1, btn2, btn3, btn4, dpad, btm1)
 
 assembly = Compound([ts, btn1, btn2, btn3, btn4, dpad, btm1])
-export_stl(assembly, "/Users/softage/RetroPad-Design/assembly_generated.stl")
+export_stl(assembly, "/Users/RetroPad-Design/assembly_generated.stl")
