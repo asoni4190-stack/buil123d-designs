@@ -19,4 +19,4 @@ result_part = retropad.part
 show(result_part)
 
 
-export_stl(result_part, "/Users/softage/Retropad-Design/Dpad/Dpad_generated.stl")
+export_stl(result_part, "/Users/Retropad-Design/Dpad/Dpad_generated.stl")
