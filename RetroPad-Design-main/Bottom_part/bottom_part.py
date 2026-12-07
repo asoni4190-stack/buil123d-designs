@@ -36,10 +36,6 @@ with BuildPart() as base_body:
         offset(amount=-1.0, mode=Mode.SUBTRACT)
     extrude(amount=-9.8238, mode=Mode.SUBTRACT)
 
-    # ✅ FIX 1: extrude moved OUTSIDE BuildSketch (was incorrectly indented inside it)
-    # ✅ FIX 2: Y location changed from 255 to 245, and height increased from 20 to 40
-    #           so the rectangle (Y=225 to Y=265) clearly cuts through the wall
-    #           without just grazing the boundary edge
 
     # Bottom chamfer
     bottom_edges = base_body.faces().sort_by(Axis.Z)[0].edges()
