@@ -25,4 +25,4 @@ show(result_part)
 
 vol = button.part.volume
 print(f"Volume = {vol:.2f} mm³")
-export_stl(result_part, "/Users/softage/RetroPad-Design/Button/button_generated.stl")
+export_stl(result_part, "/Users/RetroPad-Design/Button/button_generated.stl")
