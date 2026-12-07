@@ -111,4 +111,4 @@ with BuildPart() as part:
 result_part = part.part
 show(result_part)
 
-export_stl(result_part, "/Users/softage/RetroPad-Design/Top_shell/top_shell_generated.stl")
+export_stl(result_part, "/Users/RetroPad-Design/Top_shell/top_shell_generated.stl")
